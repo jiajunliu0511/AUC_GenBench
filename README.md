@@ -24,6 +24,14 @@ This repository contains reproducible code for the methods and experiments in **
 The POWER trial data are not publicly available due to data-sharing restrictions. 
 Simulated data are provided and are generated in `2_sim_auc.R` for different scenarios.
 
-## Reproducibility
+## How to reproduce
 
 To reproduce results, you can run the `0_get_true.R` to have an initial understanding of the oracle AUC in huge target population and use `1_scenario.R` to generate a setup file. Then, implement `2_sim_auc.R` for the simulation studies, where you would like to load all the functions for estimators.
+
+## Contact
+
+For questions or feedback, please contact:
+
+**Jiajun Liu**  
+Duke University  
+Email: jiajun.liu@duke.edu  
